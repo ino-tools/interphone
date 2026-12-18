@@ -1,6 +1,6 @@
 {
-  "versionCode": 2026121806,
-  "versionName": "2026.12.18.6",
+  "versionCode": 2026121807,
+  "versionName": "2026.12.18.7",
   "url": "https://raw.githubusercontent.com/ino-tools/interphone/main/Interphone-latest.apk",
-  "notes_ja": "ボタンを大きく・少し上に移動。押すと白く光って振動、実行中は「送信中…」、成功は緑で短く3回振動、失敗は赤で長く振動。音声は廃止。"
+  "notes_ja": "アプリのアイコンを新しくしました（モニターとOPEN）。"
 }
